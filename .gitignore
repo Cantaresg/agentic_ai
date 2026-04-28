@@ -1,6 +1,26 @@
 # Local app settings (copy from config/app_config.example.json)
 config/app_config.json
 
+# Build outputs (CMake / Qt)
+build/
+build-qt/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.ninja
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dll
+*.exe
+*.lib
+*.a
+
+# Local output artifacts
+outputs/
+
 # Doc Studio (Python / Node)
 backend/.venv/
 backend/data/
