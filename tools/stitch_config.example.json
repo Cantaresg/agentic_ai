@@ -1,0 +1,9 @@
+{
+  "mode": "concat",
+  "input_dir": ".\\outputs",
+  "output_file": ".\\outputs\\stitched_final.mp4",
+  "glob": "run_*_seg*.mp4",
+  "segment_regex": "_seg(?<seg>\\d+)\\.mp4$",
+  "fps": 16,
+  "overlap_frames": 2
+}

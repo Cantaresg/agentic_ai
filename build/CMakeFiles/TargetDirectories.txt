@@ -1,0 +1,8 @@
+D:/agentic_ai/build/CMakeFiles/agentic_ai.dir
+D:/agentic_ai/build/CMakeFiles/agentic_ai_gui.dir
+D:/agentic_ai/build/CMakeFiles/edit_cache.dir
+D:/agentic_ai/build/CMakeFiles/rebuild_cache.dir
+D:/agentic_ai/build/CMakeFiles/agentic_ai_gui_autogen_timestamp_deps.dir
+D:/agentic_ai/build/CMakeFiles/agentic_ai_gui_autogen.dir
+D:/agentic_ai/build/_deps/nlohmann_json-build/CMakeFiles/edit_cache.dir
+D:/agentic_ai/build/_deps/nlohmann_json-build/CMakeFiles/rebuild_cache.dir

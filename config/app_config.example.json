@@ -1,0 +1,30 @@
+{
+  "comfy": {
+    "base_url": "http://127.0.0.1:8188",
+    "connect_timeout_seconds": 10,
+    "request_timeout_seconds": 600
+  },
+  "paths": {
+    "workflow_templates_dir": "workflows",
+    "output_dir": "outputs"
+  },
+  "defaults": {
+    "t2i_workflow": "t2i_base.json",
+    "i2i_workflow": "i2i_base.json",
+    "ti2v_workflow": "ti2v_base.json"
+  },
+  "queue": {
+    "max_concurrent_gpu_jobs": 1
+  },
+  "prompt_manager": {
+    "enabled": false,
+    "provider": "kimi_k2_6",
+    "endpoint": "https://api.example.com/v1/chat/completions",
+    "model": "kimi-k2.6",
+    "timeout_seconds": 20,
+    "api_key_env": "KIMI_API_KEY"
+  },
+  "logging": {
+    "level": "info"
+  }
+}

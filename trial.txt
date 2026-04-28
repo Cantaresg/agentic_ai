@@ -1,0 +1,46 @@
+Test 1: T2I (fast sanity)
+Set:
+
+Mode: t2i
+Prompt: A cinematic fox in a snowy forest at sunrise, ultra detailed, soft light
+Negative: blurry, low quality, artifacts, text, watermark
+Seed: 12345
+Steps: 20
+CFG: 6
+Width/Height: 768 x 768
+Frames: 1 (ignored for T2I but fine)
+Timeout: 0 (0 = no client-side timeout; wait until ComfyUI finishes)
+Poll: 2
+Click Run Generation.
+
+Expected:
+
+log shows Submitted prompt_id...
+then Prompt finished...
+then Downloaded: outputs\...png
+Test 2: I2I (checks image pipeline)
+Mode: i2i
+Use same prompt/negative
+Denoise: 0.55
+Keep 768x768, steps 20, cfg 6
+Expected:
+
+output PNG in your output folder.
+Test 3: TI2V (short clip baseline)
+Mode: ti2v
+Prompt: A red sports car driving smoothly on a coastal road at sunset, stable camera motion
+Negative: flicker, jitter, blurry, artifacts
+Width/Height: 640 x 480
+Frames: 8
+FPS: 16
+Steps: 24
+CFG: 6
+Timeout: 0 (recommended for long TI2V; use 600/900+ only if you want a safety cutoff)
+TI2V segments: 1 (increase to run multiple shorter MP4s back-to-back; overlap is a hint for post-stitching)
+TI2V overlap (frames): 0 (optional; not auto-trimmed yet)
+Expected:
+
+run completes and downloads an output file (video or frames depending on workflow output nodes).
+
+Rig profile and optimization presets:
+- See RIG_PROFILE.md
